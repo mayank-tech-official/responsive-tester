@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayank Tech Responsive Tester</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="startup-screen" id="startupScreen">
+    <div class="startup-card">
+        <h1>Responsive Tester</h1>
+
+        <p>
+            Enter a website URL to start testing responsiveness.
+        </p>
+
+        <input
+            type="text"
+            id="urlInput"
+            placeholder="https://example.com"
+            value="https://"
+        >
+
+        <button id="loadBtn">
+            Load Website
+        </button>
+    </div>
+    </div>
+
+    <div class="mobile-warning">
+
+        <div class="warning-card">
+
+            <h1>⚠ Responsive Tester</h1>
+
+            <p>
+                This tool is designed for tablets and desktop computers.
+            </p>
+
+            <div class="specs">
+
+                <div class="spec">
+                    <span>Minimum Width</span>
+                    <strong>768px</strong>
+                </div>
+
+                <div class="spec">
+                    <span>Recommended</span>
+                    <strong>1200 × 800+</strong>
+                </div>
+
+                <div class="spec">
+                    <span>Status</span>
+                    <strong>Mobile Device Detected</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="container">
+
+        <div class="preview-wrapper">
+
+            <div class="info">
+                <span id="sizeText">1200 × 700</span>
+            </div>
+
+            <div class="preview" id="preview">
+
+                <iframe id="previewFrame" src="about:blank" title="Website Preview"></iframe>
+            </div>
+
+            <div class="bottom-control" id="widthTrack">
+                <div class="bottom-thumb" id="widthThumb"></div>
+            </div>
+
+            <div class="right-control" id="heightTrack">
+                <div class="right-thumb" id="heightThumb"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
