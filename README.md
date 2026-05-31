@@ -58,28 +58,7 @@ This is a browser security limitation and not a bug in Responsive Tester.
 - HTML5
 - CSS3
 - JavaScript (Vanilla JS)
-
-## Project Structure
-
-Responsive_Tester/
-│
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-└── README.md
-
-## Future Plans
-
-- Device presets
-- Mobile, tablet and desktop profiles
-- Screenshot capture
-- Dark and light themes
-- Responsive breakpoint viewer
-- Export settings
-- Fullscreen testing mode
-
+  
 ## Author
 
 Mayank Sinha
